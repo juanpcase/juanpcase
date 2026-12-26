@@ -2,7 +2,7 @@
 
 Estudio Ingeniería en Ciencia de Datos en el ITM (Medellín) y vengo del desarrollo de software. Me interesa el recorrido completo de los datos: extraerlos, limpiarlos, modelarlos y convertirlos en una respuesta que ayude a tomar decisiones.
 
-## Proyecto destacado
+## Proyectos destacados
 
 ### [Madrugadas con niebla](https://github.com/juanpcase/madrugadas-con-niebla)
 **¿Cuándo y dónde la niebla pone en riesgo la operación del aeropuerto El Dorado?**
@@ -12,6 +12,15 @@ Integra cerca de 738.000 reportes meteorológicos con datos de vuelos, pasajeros
 `Python` `pandas` `SciPy` `Power BI` `DAX` · Proyecto en pareja
 
 [![Dashboard de Madrugadas con niebla](https://raw.githubusercontent.com/juanpcase/madrugadas-con-niebla/main/figures/dashboard/D1_vista_principal.jpg)](https://github.com/juanpcase/madrugadas-con-niebla)
+
+### [Red Talento Andino](https://github.com/juanpcase/red-talento-andino)
+**¿Qué empresas afiliadas podrían no renovar, por qué y qué hacer?**
+
+Une afiliación, asistencia a eventos y encuestas en un tablero con un puntaje de salud de 0 a 100 y alertas por correo. Usa una organización y 600 empresas ficticias, simuladas en Python. **[Abrir el tablero en vivo](https://juanpcase.github.io/red-talento-andino/)**
+
+`Google Apps Script` `JavaScript` `Python` `Google Sheets` · Proyecto individual
+
+[![Tablero de Red Talento Andino](https://raw.githubusercontent.com/juanpcase/red-talento-andino/main/docs/capturas/direccion.png)](https://juanpcase.github.io/red-talento-andino/)
 
 ## Herramientas
 
