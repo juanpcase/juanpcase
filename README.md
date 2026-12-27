@@ -26,8 +26,13 @@ Une afiliación, asistencia a eventos y encuestas en un tablero con un puntaje d
 
 | Área | Con qué trabajo |
 |---|---|
-| Análisis de datos | Python, pandas, SciPy, matplotlib |
-| Datos y SQL | SQL, ETL, modelado dimensional |
-| Visualización | Power BI, DAX |
-| Desarrollo de software | C#, ASP.NET, Flutter |
+| Análisis de datos | Python, pandas, NumPy, SciPy, matplotlib |
+| SQL y modelado | BigQuery, PostgreSQL, SQL Server, ETL, modelado dimensional |
+| Visualización | Power BI, DAX, Power Query |
+| Automatización | Power Automate, Power Apps, Google Apps Script, n8n |
+| Desarrollo de software | JavaScript, TypeScript, C#, .NET |
 | Control de versiones | Git, GitHub |
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/juan-pablo-canas-sepulveda)
